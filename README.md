@@ -1,28 +1,61 @@
-<h1 align="center">Hi 👋, I'm Gaurav</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **Web developer**
+# Hi there, I'm Gaurav Jangid 👋
 
-- 🌱 I’m currently learning **Web development**
+**AI-Native Engineer • Full-Stack Web & Mobile Developer • BCA Student**
 
-- 👯 I’m looking to collaborate on **open sourse project**
+[![Portfolio](https://img.shields.io/badge/Portfolio-gauravportfolio18.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://gauravportfolio18.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-GauravGitsAi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GauravGitsAi)
+[![Location](https://img.shields.io/badge/Location-Alwar%2C%20Rajasthan-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
-- 🤝 I’m looking for help with **learning AI/ML & python data science**
+</div>
 
-- 💬 Ask me about **Web development**
+---
 
-- 📫 How to reach me **g25168654@gmail.com**
+### 🚀 About Me
 
-- ⚡ Fun fact **i think i'm funny coder**
+I am a second-year **Bachelor of Computer Applications (BCA)** student at Sunrise University, Alwar, and an **AI-native full-stack developer**. I focus on building fast, responsive web and mobile applications, Python automation pipelines, and custom voice-controlled AI assistants.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+- 🔭 **Currently building:** Cross-platform apps with **React.js** & **React Native**, plus automated AI/Python workflows
+- 🤖 **AI-Native Mindset:** Combining LLM APIs, prompt engineering, and automation with clean software architecture
+- 🌐 **Portfolio:** [gauravportfolio18.netlify.app](https://gauravportfolio18.netlify.app)
+- ⚡ **Fun fact:** State & national-level Kabaddi player who loves turning complex workflows into clean, one-click tools
 
-<a href="https://instagram.com/gaurav_alwar_18" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gaurav_alwar_18" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+### 🛠️ Tech Stack
+
+#### **Frontend & Mobile**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+#### **Backend & Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 
+#### **AI, Automation & Tools**
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+### 💡 Featured Work & Focus Areas
+
+- **🤖 Custom AI Voice Assistants (Jarvis / LIA / EDITH):** Python-based voice-controlled personal assistants integrating SpeechRecognition, edge-tts, and LLM APIs.
+- **🌐 Full-Stack Client Web Portals:** End-to-end web applications with authentication flows, OTP simulation, and responsive UI for local businesses and institutes.
+- **⚙️ Automated Content & Workflow Pipelines:** Scheduled automation workflows powered by Python and GitHub Actions.
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GauravGitsAi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauravGitsAi&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
