@@ -7,7 +7,8 @@
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-GAURAVPORTFOLIO18.NETLIFY.APP-10b981?style=for-the-badge&logo=netlify&logoColor=white)](https://gauravportfolio18.netlify.app)
 [![GitHub](https://img.shields.io/badge/GITHUB-GAURAVGITSAI-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GauravGitsAi)
 [![Location](https://img.shields.io/badge/LOCATION-ALWAR%2C%20RAJASTHAN-ef4444?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-
+### 🏆 Badges & Certifications
+[![Google Developer Badge](https://img.shields.io/badge/Google_Developer-Chrome_DevTools_User-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://me.developers.google.com/badges/activity/chrome-devtools/chrome-devtools-user?u=108216016887304576807)
 </div>
 
 ---
